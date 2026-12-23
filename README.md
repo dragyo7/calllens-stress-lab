@@ -6,10 +6,11 @@ An Indic speech workstation and telephony stress lab. It transcribes and synthes
   <img src="docs/assets/banner.svg" width="100%" alt="CallLens banner" />
 </p>
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-WebSockets-009688?logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-ready-2496ED?logo=docker&logoColor=white)
-![Tests](https://img.shields.io/badge/tests-158-brightgreen)
+[![CI](https://github.com/dragyo7/calllens-stress-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/dragyo7/calllens-stress-lab/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b.svg)](LICENSE)
 
 Built for **The Great Indian Internship Challenge by Gnani.ai** (November 2026).
 
@@ -74,7 +75,7 @@ Live provider calls are off by default (`ALLOW_LIVE_API=0`), and a hard cap limi
 pytest -q
 ```
 
-The suite runs offline using fixtures, so it spends no API credits. From a fresh clone, 143 tests pass; the remaining 15 need the benchmark data folder (`DATA_DIR`, default `../calllens-data`).
+The suite runs offline using fixtures, so it spends no API credits. From a fresh clone, 143 tests pass and 15 are skipped, because they need the benchmark data folder (`DATA_DIR`, default `../calllens-data`).
 
 ## Project structure
 
@@ -96,3 +97,7 @@ Documentation/  architecture, API reference, decisions, full report
 Speech models by [Gnani.ai](https://gnani.ai). Benchmark audio from Google's FLEURS dataset (CC BY 4.0).
 
 Built by [Abhyudaya Aware](https://github.com/dragyo7).
+
+## License
+
+[MIT](LICENSE) for the code. FLEURS audio is CC BY 4.0 and is not included in this repository. Gnani's models and SDK have their own terms.

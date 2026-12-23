@@ -6,12 +6,12 @@
 </p>
 
 <p align="center">
-  <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/python-3.10+-blue.svg" alt="Python 3.10+" /></a>
+  <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/python-3.12+-blue.svg" alt="Python 3.12+" /></a>
   <a href="https://fastapi.tiangolo.com"><img src="https://img.shields.io/badge/FastAPI-0.115+-009688.svg?logo=fastapi&logoColor=white" alt="FastAPI" /></a>
   <img src="https://img.shields.io/badge/tests-158%20passed-brightgreen.svg" alt="Tests: 158 Passing" />
   <img src="https://img.shields.io/badge/safety--cap-enforced-orange.svg" alt="Safety Cap: Enforced" />
   <img src="https://img.shields.io/badge/provenance-strictly%20isolated-blueviolet.svg" alt="Provenance: Isolated" />
-  <a href="https://creativecommons.org/licenses/by/4.0/"><img src="https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg" alt="License: CC BY 4.0" /></a>
+  <a href="../LICENSE"><img src="https://img.shields.io/badge/License-MIT-f59e0b.svg" alt="License: MIT" /></a>
 </p>
 
 > **Notice & Scope Clarification:** CallLens evaluates automatic speech recognition (ASR) robustness using **read speech (FLEURS Hindi `hi_in`)** and **synthetic TTS speech (Gnani Timbre v2.5)** under simulated acoustic degradation (telephony bandpass 300–3400 Hz, 8 kHz G.711 &mu;‑law companding, and calibrated Gaussian noise). **Simulated telephony on read speech is not identical to production call-center audio**, which features spontaneous speaker disfluencies, overlapping crosstalk, acoustic reverberation, and bursty packet loss. Benchmark metrics must be interpreted strictly within these controlled experimental parameters.
@@ -415,7 +415,7 @@ The platform's technical documentation is codified in `Documentation/` as the si
 ## 8. Quickstart & Reproduction Guide
 
 ### Prerequisites
-- Python 3.10+ (tested on Python 3.12.10, Windows 11 / Linux / macOS)
+- Python 3.12+ (tested on Python 3.12.10, Windows 11 / Linux / macOS)
 - Standard audio drivers (for browser playback & microphone capture)
 
 ### 1. Environment Setup
